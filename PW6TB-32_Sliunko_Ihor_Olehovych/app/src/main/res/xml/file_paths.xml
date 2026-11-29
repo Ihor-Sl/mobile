@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Каталоги, файли з яких можна передати іншим застосункам через FileProvider (content://) -->
+<paths>
+    <!-- ПЗ 23: фото та документи об'єктів -->
+    <files-path name="attachments" path="attachments/" />
+    <!-- ПЗ 24: згенеровані PDF-звіти -->
+    <files-path name="reports" path="reports/" />
+    <!-- ПЗ 23: тимчасовий файл для знімка камери -->
+    <cache-path name="camera" path="camera/" />
+</paths>

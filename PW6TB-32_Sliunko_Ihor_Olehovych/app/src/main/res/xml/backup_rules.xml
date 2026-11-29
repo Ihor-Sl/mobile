@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Резервне копіювання (Android 11 і нижче): лише журнал і налаштування; вкладення, звіти та кеш не копіюються -->
+<full-backup-content>
+    <include domain="file" path="journal/" />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

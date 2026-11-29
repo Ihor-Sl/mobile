@@ -1,0 +1,4 @@
+<resources>
+    <!-- Назва застосунку задається для кожного варіанта збірки (productFlavors у build.gradle.kts) -->
+    <string name="report_channel">Звіти</string>
+</resources>

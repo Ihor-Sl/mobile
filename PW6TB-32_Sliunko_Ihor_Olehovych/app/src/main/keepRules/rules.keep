@@ -1,0 +1,11 @@
+# ПЗ 27: правила R8 для release-збірки.
+# AGP об'єднує всі файли з src/main/keepRules і передає їх R8 разом із правилами бібліотек
+# (kotlinx.serialization, DataStore, Compose постачають власні consumer-правила).
+
+# Номери рядків у стеку викликів після обфускації (відновлюються за mapping.txt)
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+
+# MPAndroidChart не має власних правил; анімації графіків викликають сетери через рефлексію ObjectAnimator
+-keep class com.github.mikephil.charting.animation.** { *; }
+-dontwarn com.github.mikephil.charting.**
