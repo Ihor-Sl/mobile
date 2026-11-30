@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Каталоги, файли з яких можна передати іншим застосункам через FileProvider -->
+<paths>
+    <files-path name="attachments" path="attachments/" />
+    <files-path name="reports" path="reports/" />
+    <files-path name="export" path="export/" />
+    <cache-path name="camera" path="camera/" />
+</paths>
